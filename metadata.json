@@ -1,0 +1,5 @@
+{
+  "name": "weather ",
+  "description": "A smart weather dashboard powered by Gemini that provides real-time weather updates, forecasts, and AI-generated insights for any city.",
+  "requestFramePermissions": []
+}
